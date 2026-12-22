@@ -721,6 +721,7 @@ you can access the website [ICDAR](http://rrc.cvc.uab.es), and see some awesome 
 
 
 ## Datasets
+- [Image to Excel](https://imagetoexcel.io/) - Online AI OCR tool that extracts structured Excel (`.xlsx`) and CSV tables from images, receipts, and scanned PDFs without column drift.
 
 there are three websites that have the dataset list of some different data type:    
 1 - [www.iapr-tc11.org](http://www.iapr-tc11.org/mediawiki/index.php?title=Datasets_List)    
